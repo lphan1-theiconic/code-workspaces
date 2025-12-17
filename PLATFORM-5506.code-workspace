@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "path": "../deployment-manifest-mutator"
+    },
+    {
+      "path": "../deployment-manifest-packages"
+    },
+    {
+      "path": "../gh-actions"
+    }
+  ]
+}

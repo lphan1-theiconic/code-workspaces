@@ -1,0 +1,16 @@
+{
+  "folders": [
+    {
+      "path": "../gh-actions"
+    },
+    {
+      "path": "../product-lookup"
+    },
+    {
+      "path": "../produto"
+    },
+    {
+      "path": "../infrastructure-as-code"
+    }
+  ]
+}
